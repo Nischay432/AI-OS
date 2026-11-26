@@ -1,16 +1,21 @@
 ---
 id: CHANGELOG-001
 title: Changelog
-version: 0.10.0
+version: 0.10.1
 status: Living document
 owner: Nischay
 depends_on: []
-last_updated: 2026-11-16
+last_updated: 2026-11-18
 ---
 
 # Changelog
 
 All notable changes to AI-OS. Semantic versioning (no date-based versions). The newest entry here **is** the repo version (DECISION-004).
+
+## [0.10.1] - 2026-11-18
+
+### Changed
+- `reference/side-hustle-evaluation.md` (REF-HUSTLE-001): two verdict rows added, print on demand on Etsy from India and AI colouring books on Amazon KDP, both rejected with reopen conditions.
 
 ## [0.10.0] - 2026-11-16
 

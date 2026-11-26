@@ -1,11 +1,11 @@
 ---
 id: REF-HUSTLE-001
 title: Side-Hustle Evaluation
-version: 0.10.0
+version: 0.10.1
 status: Living document
 owner: Nischay
 depends_on: [FRAMEWORK-001]
-last_updated: 2026-11-16
+last_updated: 2026-11-18
 ---
 
 # Side-Hustle Evaluation
@@ -35,6 +35,8 @@ Labels: **[FACT]** read at a primary source, **[SECONDARY]**, **[ANECDOTE]**, **
 | F. Live AI trading | Reject | 87.7% of individual equity-derivatives traders lost money in FY2025-26 [FACT, SEBI]; no LLM system with credible after-cost, out-of-sample results; Anthropic's consumer terms prohibit relying on the service to buy or sell securities [FACT] | None foreseeable for an LLM-driven system |
 | F. Paper-trading project | Postpone | 200 to 400 hours with no revenue path | A first income stream exists; then only as a learning project |
 | Instagram "comment a keyword for the link" creator business | Reject as standalone | Creators mostly earn by selling courses and communities; claims checked were often wrong | Use the mechanic only to point at your own product |
+| Print on demand on Etsy from India (added 2026-11-18) | Reject as standalone | Indian shops are export-only, paid in USD via Payoneer, 5% + ₹25 processing per order, GSTIN required [FACT, Etsy help, via search extract]; the POD partner bills production before payout and a $24 tee leaves a thin margin [FACT, Printify guide]; income figures are vendor estimates with no method [SECONDARY] | An audience that already asks for your designs; then treat it as merch, not a business |
+| AI colouring books on Amazon KDP (added 2026-11-18) | Reject | AI images must be declared and new titles are capped [SECONDARY]; about $3 to $4 royalty a copy [SECONDARY]; pages generated from prompts alone are generally not protected by copyright in the US, so a winner can be copied freely [SECONDARY]; the pitches seen were a paid tool ad and a course funnel | Original art with an existing audience, judged as merch |
 
 ## Options outside the six (unresearched, test before committing)
 
