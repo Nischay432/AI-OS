@@ -1,11 +1,11 @@
 ---
 id: REF-CCODE-001
 title: Claude Code Operating Reference
-version: 0.9.1
+version: 0.10.2
 status: Living document
 owner: Nischay
 depends_on: [CLAUDE-001, SYSTEM-001]
-last_updated: 2026-11-16
+last_updated: 2026-11-26
 ---
 
 # Claude Code Operating Reference
@@ -69,13 +69,13 @@ A plugin bundles skills, hooks and commands and installs from a marketplace (a G
 
 | Plugin | Scope | Use it for |
 |---|---|---|
-| `claude-code-setup` | user | "Set up Claude Code for this project" — recommends automations for a repo |
 | `taste-skill` | user | Web UI design direction |
 | `pixelfx` | user | Pixel-art effects for games |
 | `ponytail` | user | Shorter code; adds three hooks |
-| `youtube-agent` | user | `/yt-script`, `/yt-package`, `/yt-retention`, `/yt-plan` and seven more |
-| `blender-skills` | project (`games/swapped2/`) | 3D asset work through Blender |
+| `youtube-agent` | project (`youtube-channel/`) | `/yt-script`, `/yt-package`, `/yt-retention`, `/yt-plan` and seven more |
 | `brag` | user | "Let's /brag about this" — a 20 s launch video for a shipped project (EVAL-011) |
+
+Removed 2026-11-26: `claude-code-setup` (one-off, done) and `blender-skills` (the Godot project it served was deleted; DECISION-021).
 
 Plus one loose skill at user scope: `web-design-guidelines` ("review my UI").
 
@@ -109,7 +109,8 @@ Precedence: managed policy → CLI flags → `.claude/settings.local.json` (pers
 - Add: `claude mcp add [--scope user|project] [--transport http] <name> <url-or-command>`; project scope writes committed `.mcp.json`; secrets via `${ENV_VAR}` in config, never committed.
 - Status/auth: `/mcp` in-session; `claude mcp list`.
 - Posture unchanged from CLAUDE-001: evaluate any MCP through FRAMEWORK-001 and log an EVAL — still deferred until a project needs one (per v0.3.0).
-- Configured today: Context7 and Memory at user scope (EVAL-008); Pollinations in `Downloads/Repos/.mcp.json`; Godot and Blender in `games/swapped2/.mcp.json` (EVAL-010). A `.mcp.json` in a parent folder also applies to sessions opened below it. GUI-launched sessions do not inherit the terminal PATH, so the Blender entry uses the full path to `uvx.exe`.
+- Configured today (2026-11-26): Context7 as a claude.ai connector, which reaches every session, so the local npx copy was removed; the Memory server was removed (the file-based auto memory does that job). Pollinations, chrome-devtools, Godot and Blender servers were removed on 2026-11-26. A `.mcp.json` in a parent folder also applies to sessions opened below it. GUI-launched sessions do not inherit the terminal PATH, so give full paths to executables.
+- The desktop app keeps its own MCP list (Settings > Plugins > Connectors, file `claude_desktop_config.json`), separate from Claude Code's `~/.claude.json`. Removing a server from one leaves it in the other: check both.
 
 ## 9. Headless / automation
 

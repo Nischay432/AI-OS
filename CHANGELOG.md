@@ -1,16 +1,25 @@
 ---
 id: CHANGELOG-001
 title: Changelog
-version: 0.10.1
+version: 0.10.2
 status: Living document
 owner: Nischay
 depends_on: []
-last_updated: 2026-11-18
+last_updated: 2026-11-26
 ---
 
 # Changelog
 
 All notable changes to AI-OS. Semantic versioning (no date-based versions). The newest entry here **is** the repo version (DECISION-004).
+
+## [0.10.2] - 2026-11-26
+
+### Added
+- DECISION-021: the next 3D game is built in three.js; the Godot track is shelved and DECISION-003 is marked superseded for 3D.
+
+### Changed
+- `reference/claude-code-guide.md`: plugin table and "configured today" MCP list match the 2026-11-26 cleanup; new note that the desktop app keeps its own MCP list.
+- `reference/tool-evaluations.md`: EVAL-008 and EVAL-010 record what was removed on 2026-11-26 and why.
 
 ## [0.10.1] - 2026-11-18
 

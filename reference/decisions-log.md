@@ -1,16 +1,27 @@
 ---
 id: REF-DECISIONS-001
 title: Decisions Log
-version: 0.8.0
+version: 0.10.2
 status: Living document
 owner: Nischay
 depends_on: [FRAMEWORK-001]
-last_updated: 2026-08-22
+last_updated: 2026-11-26
 ---
 
 # Decisions Log
 
 Append-only. Format defined in `DECISION_FRAMEWORK.md`. Newest at top.
+
+---
+
+### DECISION-021: Next 3D game engine — three.js; Godot track shelved (supersedes DECISION-003 for 3D)
+
+- **Options considered:** keep Godot 4 with the Blender + Godot MCP toolchain (DECISION-003, EVAL-010); three.js (r187) with the web-engines skills; Phaser or PixiJS (2D only, so out for a 3D game)
+- **Chose:** three.js for the next 3D game, a new concept still to be picked. The Godot co-op project (v1 and v2) was deleted on 2026-11-26 as failed; the Godot editor stays installed, but no project uses it.
+- **Why:** the Godot pipeline cost too many tokens per session: about 95 Blender skill descriptions, plus Godot and Blender MCP servers returning screenshots and debug output into context (PRINCIPLE-006). three.js reuses the TypeScript and web skills already proven on a shipped real-time web game, runs in the browser preview Claude already drives, and needs no MCP server: three skills (scene setup, glTF loading, materials and lighting) load only when used.
+- **Trade-off accepted:** no editor, no native desktop or console export, and Steam needs a wrapper (Electron or similar). Asset work moves to ready-made glTF packs instead of driving Blender.
+- **Reversible?:** yes, per project; nothing is built yet. Revisit if a concept needs native export or console targets.
+- **Date:** 2026-11-26
 
 ---
 
@@ -198,6 +209,8 @@ Append-only. Format defined in `DECISION_FRAMEWORK.md`. Newest at top.
 ---
 
 ### DECISION-003: Game engine
+
+> Superseded for 3D by DECISION-021 (2026-11-26): the next 3D game uses three.js.
 
 - **Options considered:** Godot 4, Unity 6, Phaser (web-only)
 - **Chose:** Godot 4

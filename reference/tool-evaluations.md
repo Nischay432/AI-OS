@@ -1,11 +1,11 @@
 ---
 id: REF-TOOLS-001
 title: Tool Evaluations
-version: 0.9.1
+version: 0.10.2
 status: Living document
 owner: Nischay
 depends_on: [FRAMEWORK-001]
-last_updated: 2026-11-16
+last_updated: 2026-11-26
 ---
 
 # Tool Evaluations
@@ -73,6 +73,7 @@ Covers: NotebookLM, Kling AI, Higgsfield AI, Runway ML, Seedance, Google Flow, L
 - **Rejected:** web-search MCPs (Claude Code has built-in WebSearch/WebFetch + browser — pure redundancy) and any "token optimization" MCP (doesn't exist as a category; token discipline is PRINCIPLE-006 practice, and every added MCP *costs* context).
 - **Step 1 (free-first):** pass for both — no card, no key, local execution.
 - **Date:** 2026-08-03. Re-verify package health if either misbehaves; both are drop-one-line-from-config reversible.
+- **Update 2026-11-26:** both local servers removed. Context7 is now reached as a claude.ai connector in every session; Memory had one recorded call in the sessions on file and duplicated the file-based auto memory.
 
 ## EVAL-009: ECC agent-harness bundle (`affaan-m/ecc`) — ⚠️ Cherry-picked one idea; wholesale install rejected
 
@@ -119,6 +120,7 @@ Covers: NotebookLM, Kling AI, Higgsfield AI, Runway ML, Seedance, Google Flow, L
   - OpenHiggsField, Voice Studio, OpenSEO, AppFlowy, OpenWhisper, OpenProject, Cal.com, Chatwoot, Cap — standalone apps, not Claude Code extensions.
 - **Remove with:** `claude plugin uninstall <name>@<marketplace>`; delete `~/.claude/skills/web-design-guidelines/`; delete the server from `games/swapped2/.mcp.json`; `uv tool uninstall skillspector`.
 - **Date:** 2026-11-13. Review on 2026-12-13: keep what was actually invoked, uninstall the rest.
+- **Early cut, 2026-11-26:** claude-code-setup, blender-skills, Godot MCP and Blender MCP removed (the Godot game was deleted and the Godot + Blender pipeline cost too many tokens; DECISION-021); youtube-agent limited to `youtube-channel/`. Still on trial: taste-skill, web-design-guidelines, pixelfx, ponytail, SkillSpector.
 
 ## EVAL-011: brag (`latent-spaces/brag`) — ✅ Adopted after one real use; OpenJarvis, OmniRoute and a game-dev skills pack assessed
 
