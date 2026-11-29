@@ -1,11 +1,11 @@
 ---
 id: REF-HUSTLE-001
 title: Side-Hustle Evaluation
-version: 0.10.1
+version: 0.10.3
 status: Living document
 owner: Nischay
 depends_on: [FRAMEWORK-001]
-last_updated: 2026-11-18
+last_updated: 2026-11-30
 ---
 
 # Side-Hustle Evaluation
@@ -37,6 +37,7 @@ Labels: **[FACT]** read at a primary source, **[SECONDARY]**, **[ANECDOTE]**, **
 | Instagram "comment a keyword for the link" creator business | Reject as standalone | Creators mostly earn by selling courses and communities; claims checked were often wrong | Use the mechanic only to point at your own product |
 | Print on demand on Etsy from India (added 2026-11-18) | Reject as standalone | Indian shops are export-only, paid in USD via Payoneer, 5% + ₹25 processing per order, GSTIN required [FACT, Etsy help, via search extract]; the POD partner bills production before payout and a $24 tee leaves a thin margin [FACT, Printify guide]; income figures are vendor estimates with no method [SECONDARY] | An audience that already asks for your designs; then treat it as merch, not a business |
 | AI colouring books on Amazon KDP (added 2026-11-18) | Reject | AI images must be declared and new titles are capped [SECONDARY]; about $3 to $4 royalty a copy [SECONDARY]; pages generated from prompts alone are generally not protected by copyright in the US, so a winner can be copied freely [SECONDARY]; the pitches seen were a paid tool ad and a course funnel | Original art with an existing audience, judged as merch |
+| Digital downloads on Etsy from India, made with AI help (added 2026-11-30) | Reject as a first move | A regular GSTIN is required from day one whatever the turnover, plus a $10 setup fee [SECONDARY, Etsy help via search extract, confirmed by an outside-model check]; listing fee, 6.5% transaction and 5% + ₹25 processing take about a fifth of a $5 download [ESTIMATE]; October 2026 rules require AI disclosure and ban AI-made functional guides, prompt bundles and bot-made listings [SECONDARY]; planners, wall art and printables are saturated and the press reports sellers with falling sales [SECONDARY, Aug to Nov 2026] | One product that already sells elsewhere (Gumroad, itch.io), or a GSTIN held anyway for another business; prefer skill-based assets (game UI kits, sprites, sound packs) over decorative printables [JUDGMENT]; check GST on exports with a CA before the first sale |
 
 ## Options outside the six (unresearched, test before committing)
 
