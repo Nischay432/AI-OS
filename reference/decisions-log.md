@@ -1,16 +1,27 @@
 ---
 id: REF-DECISIONS-001
 title: Decisions Log
-version: 0.10.2
+version: 0.10.4
 status: Living document
 owner: Nischay
 depends_on: [FRAMEWORK-001]
-last_updated: 2026-11-26
+last_updated: 2026-11-30
 ---
 
 # Decisions Log
 
 Append-only. Format defined in `DECISION_FRAMEWORK.md`. Newest at top.
+
+---
+
+### DECISION-022: 3D and long-form videos — KayKit characters or Roblox videos
+
+- **Options considered:** code-drawn stick figures, big-head ("chibi") versions of the CC0 Quaternius humans, KayKit Adventurers (CC0 chibi), a commissioned cast (Fiverr, with ARKit face shapes), bought face-rigged packs, AI-made 3D characters (Meshy/Tripo), Roblox videos (the Story Creator experience or Roblox Studio)
+- **Chose:** any 3D or long-form video outside the 2D Shorts work uses either **KayKit** characters in the three.js + Remotion renderer, or **Roblox videos**. KayKit is the only cast for new code-rendered episodes; the stick and chibi prototypes were removed from the code.
+- **Why:** three looks were prototyped in one scene and KayKit read best. Commissioning costs money before any episode exists, and a review found the bigger quality levers are direction, light, sound and simple faces, not the mesh. KayKit is free (CC0) and already wired into the renderer, so a new episode stays one JSON file plus a voice track. Roblox is not cheaper in Claude tokens unless the owner builds and records the video by hand: having Claude drive the Roblox app through screenshots is likely the costliest way to work (not measured).
+- **Trade-off accepted:** stock characters that thousands of games also use, and no acting faces yet (planned: drawn faces, blinks and mouth shapes). Roblox's rules allow ads on gameplay captures but not their use in a "series" or other off-platform derivative work, so a monetised Roblox story series needs written clarification from Roblox first.
+- **Reversible?:** yes. Revisit with one custom hero character only if a finished episode shows the stock cast hurts, or test Roblox Studio's avatar and animation generators if KayKit's faces or moves fall short.
+- **Date:** 2026-11-30
 
 ---
 

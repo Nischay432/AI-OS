@@ -1,7 +1,7 @@
 ---
 id: CHANGELOG-001
 title: Changelog
-version: 0.10.3
+version: 0.10.4
 status: Living document
 owner: Nischay
 depends_on: []
@@ -11,6 +11,11 @@ last_updated: 2026-11-30
 # Changelog
 
 All notable changes to AI-OS. Semantic versioning (no date-based versions). The newest entry here **is** the repo version (DECISION-004).
+
+## [0.10.4] - 2026-11-30
+
+### Added
+- DECISION-022: 3D and long-form videos use KayKit characters or Roblox videos; KayKit is the only cast for new code-rendered episodes.
 
 ## [0.10.3] - 2026-11-30
 
